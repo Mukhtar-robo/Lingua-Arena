@@ -1,3 +1,4 @@
+export type Level = 'B1' | 'B2' | 'C1';
 export type Q={id:string;category:'grammar'|'vocabulary'|'idioms';level:'B1'|'B2'|'C1';type:'mcq'|'fill_blank';prompt:string;options:string[];correctAnswer:string;explanation:string};
 export const questions:Q[] = [
 {id:'g1',category:'grammar',level:'B1',type:'mcq',prompt:'If I ___ more time, I would take a course in linguistics.',options:['have','had','will have','would have'],correctAnswer:'had',explanation:'The second conditional uses the past simple in the if-clause for an unreal present situation.'},
